@@ -269,14 +269,12 @@ The use of NDWI, raster processing, vector polygon extraction, area calculation,
 
 The project can be further developed for multi-date water monitoring and improved water resource analysis.
 
-## 15. Author
+## 5. Developed By
 
-**Name:** Your Name
+Name: Agathiyan M
 
-**Project Title:** Water Body Detection and Mapping Using Python and GIS
+Project Title: Water Body Detection and Mapping Using Python and GIS
 
-**Tools:** Python, Remote Sensing, GIS, Landsat 8/9
-
----
+Tools:Python, Remote Sensing, GIS, Landsat 8/9
 
 ⭐ If you find this project useful, consider giving the repository a star!
