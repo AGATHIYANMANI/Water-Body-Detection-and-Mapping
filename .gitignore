@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+data/landsat/
+*.TIF
+*.tif
+# Large boundary data
+data/boundaries/
+
+# Large intermediate raster files
+outputs/*.tif
+outputs/*.TIF
+
+# Intermediate GIS files
+outputs/water_bodies.gpkg
+
+# Large detailed CSV
+outputs/water_body_area_details.csv
